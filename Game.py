@@ -107,7 +107,6 @@ if seleccion == "2":
             #Crea punto de conexión y espera a que otro jugador se conecte
             with socket.create_server(("", 5000)) as sala:
                 print("-------------------------------------------------")
-                print(" Ip de la sala: 192.168.68.51")
                 print("Sala creada. Esperando al otro jugador...")
                 print("-------------------------------------------------")
                 
